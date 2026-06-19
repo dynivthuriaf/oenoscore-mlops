@@ -1,0 +1,12 @@
+pandas 
+mlflow
+numpy
+scikit-learn
+python-box
+pyYAML
+tqdm
+ensure
+joblib
+Flask
+Flask-Cors
+gunicorn

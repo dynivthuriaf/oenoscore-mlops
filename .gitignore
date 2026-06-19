@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated data, models and experiment logs
+artifacts/
+logs/
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+
+# Notebook and editor metadata
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# Local configuration
+.env
+.DS_Store
+Thumbs.db

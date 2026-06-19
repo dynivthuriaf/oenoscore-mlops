@@ -1,0 +1,15 @@
+.git
+.github
+.gthub
+.venv
+venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.ipynb_checkpoints
+artifacts
+logs
+mlruns
+mlartifacts
+mlflow.db*
+.env
